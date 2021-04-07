@@ -21,7 +21,7 @@
 | **`ccshop.user.*`**                | Gives all User permissions listed below.          |
 | **`ccshop.user.useshop`**          | Allow buying/selling from player shops.           |
 | **`ccshop.user.createshop`**       | Allow creating player shops.                      |
-| **`ccshop.user.manage`**           | Allows users to manage their shops from `/ccshop manage` command. Limited to shops within a configurable range. |
+| **`ccshop.user.manage`**           | Allows users to manage their shops from `/ccshop manage` command. Limited to shops within a configurable range (unlimited by default). |
 | **`ccshop.user.stockcheck`**       | Allows a user to access the stock checker for their shops. |
 | **`ccshop.user.setlang`**          | Allow users to select their own language.         |
 | **`ccshop.admin`**                 | Access admin commands.                            |
