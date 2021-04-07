@@ -1,14 +1,17 @@
 # ccShop - Modern Player Shops 
 ### Modern Sign / Chest based player shops. GUI based. 
 
-ccShop is a GUI-Based Player Shops plugin. It uses storage in the world along with signs to interact with shops, 
+ccShop is a GUI-Based Player Shops plugin. It uses storage in the world along with signs to interact with shops.
 
-[Buy on Spigot.](#) [Buy on MCMarket](#)    
+Spigot and Paper **1.14 to 1.16** are supported.
 
+[Buy on Spigot](#) • [Buy on MCMarket](#) • [Join the Support Discord Server](https://discord.gg/zy3MaPq)
+
+## Wiki Sections:
 - [**Installation / Getting Started**](#)
 - [Commands and Permissions](#)
 - [Shop Limits](#)
-- [Multi-Lingual System](#)
+- [Language System](#)
 
 ## Basic Shop Setup
 Each Player shop still needs a sign and a container (eg. Chest, Barrel, etc.).   
