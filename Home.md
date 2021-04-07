@@ -11,10 +11,10 @@ Spigot and Paper **1.14 to 1.16** are supported.
 - [Issue Tracker](https://github.com/TheClowner/ccshop-support/issues)
 
 ## Setup / Wiki Pages
-- [**Installation / Getting Started**](#)
-- [Commands and Permissions](#)
-- [Shop Limits](#)
-- [Language System](#)
+- [**Installation / Getting Started**](https://github.com/TheClowner/ccshop-support/wiki/Getting-Started)
+- [Commands and Permissions](https://github.com/TheClowner/ccshop-support/wiki/Commands-Permissions)
+- [Shop Limits](https://github.com/TheClowner/ccshop-support/wiki/Limits)
+- [Language System](https://github.com/TheClowner/ccshop-support/wiki/Language)
 
 ## Basic Shop Setup *(Instructions for players)*
 Each Player shop still needs a sign and a container (eg. Chest, Barrel, etc.).   
