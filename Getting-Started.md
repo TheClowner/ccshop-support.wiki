@@ -16,7 +16,7 @@ ccShop should work immediately out of the box, without changing any settings.
 You only need to ensure you have the correct permissions.   
 
 ### Permissions
-Anyone you wish to be able to make shops will need the `ccshop.user` permission as well as `ccshop.createshop`.
+Anyone you wish to be able to make shops will need the `ccshop.user.createshop` permission.
 
 To access the admin commands, you need the `ccshop.admin` permission, and `ccShop.bypass.shopProtection` will let you bypass chest and sign protection for shops.
 
