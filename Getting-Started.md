@@ -20,6 +20,8 @@ Anyone you wish to be able to make shops will need the `ccshop.user` permission 
 
 To access the admin commands, you need the `ccshop.admin` permission, and `ccShop.bypass.shopProtection` will let you bypass chest and sign protection for shops.
 
+[View all Commands and Permissions](https://github.com/TheClowner/ccshop-support/wiki/Commands-Permissions)
+
 ### Creating a Shop
 You can create a shop by placing a sign with **`[shop]`** on the top line.    
 You can change what this first line text should be in lang.yml.   
