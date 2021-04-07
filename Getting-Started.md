@@ -11,15 +11,29 @@ You can then configure ccShop how you like.
 
 # Getting Started
 ccShop should work immediately out of the box, without changing any settings.   
+You only need to ensure you have the correct permissions.   
 
 ### Permissions
 Anyone you wish to be able to make shops will need the `ccshop.user` permission as well as `ccshop.createshop`.
 
 To access the admin commands, you need the `ccshop.admin` permission, and `ccShop.bypass.shopProtection` will let you bypass chest and sign protection for shops.
 
-You can then create a shop by placing a sign with `[shop]` on the top line.    
-Right clicking the sign will then open a management GUI.     
-You can change what this first line text should be in lang.yml.
+### Creating a Shop
+You can create a shop by placing a sign with **`[shop]`** on the top line.    
+You can change what this first line text should be in lang.yml.   
+
+**Right clicking** the sign will then open a **management GUI.**    
+If the sign is near a chest or other storage container, the shop will automatically link with it, otherwise you can do this from the GUI.
+ 
+You can also specify more on the sign, but these are all optional:
+Sign Format:   
+> **Line 1:** `[shop]`   
+> **Line 2:** Item Name or `auto`   
+> **Line 3:** Item Price - the price for **each** item.   
+> **Line 4:** `buy` or `sell` - whether this is a buy or sell shop   
+> `auto` as an item name will add the items found in the shops storage.   
+
+
 
 ### Configuration
 If you do want to change things, the configuration is split into several files:    
