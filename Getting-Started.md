@@ -1,5 +1,7 @@
 # Installation
 
+> **Please note:** Only Spigot and Paper **1.14 to 1.16** are currently supported!
+
 ccShop has two dependencies:
 - [**Vault**](https://www.spigotmc.org/resources/vault.34315/)    
   Used to link into your economy.
@@ -25,15 +27,12 @@ You can change what this first line text should be in lang.yml.
 **Right clicking** the sign will then open a **management GUI.**    
 If the sign is near a chest or other storage container, the shop will automatically link with it, otherwise you can do this from the GUI.
  
-You can also specify more on the sign, but these are all optional:
-Sign Format:   
+You can also specify more on the sign, but these are all optional:    
 > **Line 1:** `[shop]`   
 > **Line 2:** Item Name or `auto`   
 > **Line 3:** Item Price - the price for **each** item.   
 > **Line 4:** `buy` or `sell` - whether this is a buy or sell shop   
 > `auto` as an item name will add the items found in the shops storage.   
-
-
 
 ### Configuration
 If you do want to change things, the configuration is split into several files:    
