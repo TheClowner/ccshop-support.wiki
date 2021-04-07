@@ -1,37 +1,18 @@
 ## Player Commands
 
-- **`/ccshop`**    
-  Show a help page, including the sign formatting. 
-  > Permission `ccshop.user`    
-
-- **`/ccshop manage`**    
-  Open a main shop manager GUI
-  > Permission `ccshop.user.manage` (within 16 blocks) and `ccshop.user.manage.remote` (from anywhere)    
-
-- **`/ccshop manage [id]`**    
-  Open the management GUI for a specific shop ID.     
-  > Permission `ccshop.user.manage` (within 16 blocks) and `ccshop.user.manage.remote` (from anywhere)    
-
-- **`/ccshop stockcheck`**    
-  Open the stock checker GUI.
-  > Permission `ccshop.user.stockcheck`    
-
-- **`/ccshop setlanguage <langID>`**     
-  Allows a user to select their language, if Multi-lingual support is enabled.    
-  See [language page](https://github.com/TheClowner/ccshop-support/wiki/Language) for details.   
-  > Permission `ccshop.user.setlang`    
+| Command                            | Permission                | Description                                                  |
+|------------------------------------|---------------------------|--------------------------------------------------------------|
+| **`/ccshop`**                      | `ccshop.user`             | Show a help page, including the sign formatting.             |
+| **`/ccshop manage`**               | `ccshop.user.manage`      | Open a main shop manager GUI. (Limited to shops within 16 blocks by default) |
+| **`/ccshop manage [id]`**          | `ccshop.user.manage`      | Open the management GUI for a specific shop ID. (Limited to shops within 16 blocks by default) |
+| **`/ccshop stockcheck`**           | `ccshop.user.stockcheck`  | Open the stock checker GUI.                                  |
+| **`/ccshop setlanguage <langID>`** | `ccshop.user.setlang`     | Allows a user to select their language, if Multi-lingual support is enabled. See [language page](https://github.com/TheClowner/ccshop-support/wiki/Language) for details. |
 
 ## Admin Commands
-
-- **`/ccshopadm reload`**    
-  Reload the plugin configs.     
-  > Permission `ccshop.admin`
-
-- **`/ccshopadm setplayerlang <name> <langID>`**     
-  Set a player's language to the given ID.    
-  Only works if Multi-Lingual support is enabled.     
-  See [language page](https://github.com/TheClowner/ccshop-support/wiki/Language) for details.    
-  > Permission `ccshop.admin`    
+| Command                            | Permission                | Description                                                  |
+|------------------------------------|---------------------------|--------------------------------------------------------------|
+| **`/ccshopadm reload`**            | `ccshop.admin`            |  Reload the plugin configs.                                  |
+| **`/ccshopadm setplayerlang <name> <langID>`** | `ccshop.admin` | Set a player's language, if multi-lingual support is enabled. See [language page](https://github.com/TheClowner/ccshop-support/wiki/Language) for details. |
 
 ## All Permissions
 | Permission                         | Description                      |
