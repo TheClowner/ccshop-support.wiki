@@ -11,7 +11,7 @@
 ## Admin Commands
 | Command                            | Permission                | Description                                                  |
 |------------------------------------|---------------------------|--------------------------------------------------------------|
-| **`/ccshopadm reload`**            | `ccshop.admin`            |  Reload the plugin configs.                                  |
+| **`/ccshopadm reload [config|all]`** | `ccshop.admin`            |  Reload the plugin configs. `all` will also reload all shop data (recent changes may be lost). |
 | **`/ccshopadm setplayerlang <name> <langID>`** | `ccshop.admin` | Set a player's language, if multi-lingual support is enabled. See [language page](https://github.com/TheClowner/ccshop-support/wiki/Language) for details. |
 
 ## All Permissions
