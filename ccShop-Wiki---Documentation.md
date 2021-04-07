@@ -3,8 +3,7 @@
 
 ccShop is a GUI-Based Player Shops plugin. It uses storage in the world along with signs to interact with shops, 
 
-- [Buy on Spigot.](#) 
-- [Buy on MCMarket](#)   
+[Buy on Spigot.](#) [Buy on MCMarket](#)    
 
 - [**Installation / Getting Started**](#)
 - [Commands and Permissions](#)
@@ -12,25 +11,25 @@ ccShop is a GUI-Based Player Shops plugin. It uses storage in the world along wi
 - [Multi-Lingual System](#)
 
 ## Basic Shop Setup
-Each Player shop still needs a sign and a container (eg. Chest, Barrel, etc.). 
-Customers will need to come to the physical location of the shop in order to buy/sell from it. 
+Each Player shop still needs a sign and a container (eg. Chest, Barrel, etc.).   
+Customers will need to come to the physical location of the shop in order to buy/sell from it.    
 
-Setting up a shop is as simple as placing a sign near a container
+Setting up a shop is as simple as placing a sign near a container   
 
-Sign Format:
-> **Line 1:** `[shop]`
-> *optional* **Line 2:** Item Name or `auto`
-> *optional* **Line 3:** Item Price - the price for **each** item.
-> *optional* **Line 4:** `buy` or `sell` - whether this is a buy or sell shop
-> `auto` as an item name will add the items found in the shops storage.
-> The first line is required, but all other options can be set in the GUI instead. 
+Sign Format:   
+> **Line 1:** `[shop]`   
+> *optional* **Line 2:** Item Name or `auto`   
+> *optional* **Line 3:** Item Price - the price for **each** item.   
+> *optional* **Line 4:** `buy` or `sell` - whether this is a buy or sell shop   
+> `auto` as an item name will add the items found in the shops storage.   
+> The first line is required, but all other options can be set in the GUI instead.    
 
 Right clicking on the sign will open a Shop manager GUI, which allows you to change some of the shop settings, as well as open it to allow customers to use it.
 
 ## Plugin Features:
 ### General:
-- Vault Economy
-> ccShop uses Vault to link to your economy, so it will work with any economy plugin that supports Vault.
+- Vault Economy   
+ccShop uses Vault to link to your economy, so it will work with any economy plugin that supports Vault.
 
 - Multi-Lingual system
 > You can setup multiple languages for all command and GUI text, and allow your players to select their preferred language. *This feature is disabled by default, and does not apply to sign text, currency and date formats*
