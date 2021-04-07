@@ -1,6 +1,6 @@
 ## Documentation
 - [Wiki Home](https://github.com/TheClowner/ccshop-support/wiki)
-- [**Installation / Getting Started**](https://github.com/TheClowner/ccshop-support/wiki/Getting-Started)
+- [Installation / Getting Started](https://github.com/TheClowner/ccshop-support/wiki/Getting-Started)
 - [Commands and Permissions](https://github.com/TheClowner/ccshop-support/wiki/Commands-Permissions)
 - [Shop Limits](https://github.com/TheClowner/ccshop-support/wiki/Limits)
 - [Language System](https://github.com/TheClowner/ccshop-support/wiki/Language)
