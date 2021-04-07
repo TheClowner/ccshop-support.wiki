@@ -34,14 +34,13 @@
   > Permission `ccshop.admin`    
 
 ## All Permissions
-
-- `ccshop.user` - access user commands
-- `ccshop.user.createshop` - allow creating player shops
-- `ccshop.user.manage` - allows users to manage their shops from `/ccshop manage` command. Limited to shops within 16 blocks of you. 
-- `ccshop.user.manage.remote` - removes the distance limit on management command. 
-- `ccshop.user.stockcheck` - allows a user to access the stock checker for their shops.
-- `ccshop.user.setlang` - allow users to select their own language
-
-- `ccshop.admin` - access admin commands
-
-- `ccShop.bypass.shopProtection` - allows bypassing of sign and chest protection for shops
+| Permission                     | Description                      |
+|--------------------------------|----------------------------------|
+| `ccshop.user`                  | Access user commands.            |
+| `ccshop.user.createshop`       | Allow creating player shops.     |
+| `ccshop.user.manage`           | Allows users to manage their shops from `/ccshop manage` command. Limited to shops within 16 blocks of you. |
+| `ccshop.user.manage.remote`    | Removes the distance limit on management command.  |
+| `ccshop.user.stockcheck`       | Allows a user to access the stock checker for their shops. |
+| `ccshop.user.setlang`          | Allow users to select their own language. |
+| `ccshop.admin`                 | Access admin commands.            |
+| `ccShop.bypass.shopProtection` | Allows bypassing of sign and chest protection for shops. |
