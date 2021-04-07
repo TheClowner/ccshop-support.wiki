@@ -16,9 +16,12 @@ ccShop should work immediately out of the box, without changing any settings.
 You only need to ensure you have the correct permissions.   
 
 ### Permissions
-Anyone you wish to be able to make shops will need the `ccshop.user.createshop` permission.
+Anyone you wish to be able to make shops will need the `ccshop.create.playershop` permission.
+Anyone you wish to be able to buy or sell at shops will need the `ccshop.use.playershop` permission.
 
 To access the admin commands, you need the `ccshop.admin` permission, and `ccShop.bypass.shopProtection` will let you bypass chest and sign protection for shops.
+
+To access player commands (and remotely manage shops) you'll need `ccshop.user.*`
 
 [View all Commands and Permissions](https://github.com/TheClowner/ccshop-support/wiki/Commands-Permissions)
 
