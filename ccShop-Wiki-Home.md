@@ -11,7 +11,6 @@ Spigot and Paper **1.14 to 1.16** are supported.
 - [Issue Tracker](https://github.com/TheClowner/ccshop-support/issues)
 
 ## Setup / Wiki Pages
-- [Main Wiki Page](https://github.com/TheClowner/ccshop-support/wiki)
 - [**Installation / Getting Started**](#)
 - [Commands and Permissions](#)
 - [Shop Limits](#)
