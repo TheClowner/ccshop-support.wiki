@@ -1,4 +1,5 @@
-# ccShop - Modern Player Shops > Modern Sign / Chest based player shops. GUI based. 
+# ccShop - Modern Player Shops 
+### Modern Sign / Chest based player shops. GUI based. 
 
 ccShop is a GUI-Based Player Shops plugin. It uses storage in the world along with signs to interact with shops, 
 
@@ -10,7 +11,7 @@ ccShop is a GUI-Based Player Shops plugin. It uses storage in the world along wi
 - [Shop Limits](#)
 - [Multi-Lingual System](#)
 
-### Basic Shop Setup
+## Basic Shop Setup
 Each Player shop still needs a sign and a container (eg. Chest, Barrel, etc.). 
 Customers will need to come to the physical location of the shop in order to buy/sell from it. 
 
@@ -26,8 +27,8 @@ Sign Format:
 
 Right clicking on the sign will open a Shop manager GUI, which allows you to change some of the shop settings, as well as open it to allow customers to use it.
 
-### Plugin Features:
-#### General:
+## Plugin Features:
+### General:
 - Vault Economy
 > ccShop uses Vault to link to your economy, so it will work with any economy plugin that supports Vault.
 
@@ -36,7 +37,6 @@ Right clicking on the sign will open a Shop manager GUI, which allows you to cha
 > All text seen by your players is editable. 
 > NOTE: only **English** translations are supplied with the plugin.
 
-#### Player Shops
 - Multiple container support
 > Each shop can have multiple containers as it's storage. 
 > Default limit for containers is 4, this is configurable
@@ -49,14 +49,14 @@ Right clicking on the sign will open a Shop manager GUI, which allows you to cha
 > Each shop can buy and sell multiple item types. Up to a configurable limit.
 > By default shops can have up to 5 items, each of which can be to buy/sell, with it's own price and other settings.
 
-#### Customer Interaction
+### Customer Interaction
 - Buy in your desired quantity
 > In the customer GUI you can pick how much of an item you wish to buy or sell, No spamming a sign when you need a lot of an item!
 
 - See how much you can afford
 > Quantities you can't afford will show as barriers (by default) in the GUI. No need to click to check if you have enough. The same is also true when a shop is short on stock. 
 
-#### Shop Management
+### Shop Management
 - Stock Checking
 > View how much stock your shop has remotely.
 > `/ccshop stockcheck` will show you the last known stock for all items in all your shops!
@@ -88,7 +88,7 @@ Right clicking on the sign will open a Shop manager GUI, which allows you to cha
 - Confirmation Screens
 > We wont let you delete your shop by accident! Several more 'risky' options will show you a confirm screen before taking action. 
 
-#### Administration Features
+### Administration Features
 - Item Price Limits
 > You can set Maximum and Minimum prices for buying/selling certain items.
 
