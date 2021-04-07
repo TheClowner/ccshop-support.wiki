@@ -1,5 +1,4 @@
-# ccShop - Modern Player Shops
-## Modern Sign / Chest based player shops. GUI based. 
+# ccShop - Modern Player Shops > Modern Sign / Chest based player shops. GUI based. 
 
 ccShop is a GUI-Based Player Shops plugin. It uses storage in the world along with signs to interact with shops, 
 
