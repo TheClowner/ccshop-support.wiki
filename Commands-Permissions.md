@@ -15,13 +15,17 @@
 | **`/ccshopadm setplayerlang <name> <langID>`** | `ccshop.admin` | Set a player's language, if multi-lingual support is enabled. See [language page](https://github.com/TheClowner/ccshop-support/wiki/Language) for details. |
 
 ## All Permissions
-| Permission                         | Description                      |
-|------------------------------------|----------------------------------|
-| **`ccshop.user`**                  | Access user commands.            |
-| **`ccshop.user.createshop`**       | Allow creating player shops.     |
+| Permission                         | Description                                       |
+|------------------------------------|---------------------------------------------------|
+| **`ccshop.user`**                  | Access basic user commands.                       |
+| **`ccshop.user.*`**                | Gives all User permissions listed below.          |
+| **`ccshop.user.useshop`**          | Allow buying/selling from player shops.           |
+| **`ccshop.user.createshop`**       | Allow creating player shops.                      |
 | **`ccshop.user.manage`**           | Allows users to manage their shops from `/ccshop manage` command. Limited to shops within a configurable range. |
 | **`ccshop.user.stockcheck`**       | Allows a user to access the stock checker for their shops. |
-| **`ccshop.user.setlang`**          | Allow users to select their own language. |
-| **`ccshop.admin`**                 | Access admin commands.            |
+| **`ccshop.user.setlang`**          | Allow users to select their own language.         |
+| **`ccshop.admin`**                 | Access admin commands.                            |
+| **`ccShop.bypass.*`**              | Bypass all protection and limits.                 |
 | **`ccShop.bypass.shopprotection`** | Allows bypassing of sign and chest protection for shops. |
-| **`ccshop.bypass.managerange`**    | Removes the distance limit on management command.  |
+| **`ccshop.bypass.shoplimit`**      | Allows bypassing the shop limit.                  |
+| **`ccshop.bypass.managerange`**    | Removes the distance limit on management command. |
