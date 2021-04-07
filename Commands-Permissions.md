@@ -6,15 +6,15 @@
 
 - **`/ccshop manage`**    
   Open a main shop manager GUI
-  > Permission `ccshop.user`    
+  > Permission `ccshop.user.manage` (within 16 blocks) and `ccshop.user.manage.remote` (from anywhere)    
 
 - **`/ccshop manage [id]`**    
   Open the management GUI for a specific shop ID.     
-  > Permission `ccshop.user`    
+  > Permission `ccshop.user.manage` (within 16 blocks) and `ccshop.user.manage.remote` (from anywhere)    
 
 - **`/ccshop stockcheck`**    
   Open the stock checker GUI.
-  > Permission `ccshop.user`    
+  > Permission `ccshop.user.stockcheck`    
 
 - **`/ccshop setlanguage <langID>`**     
   Allows a user to select their language, if Multi-lingual support is enabled.    
@@ -34,8 +34,14 @@
   > Permission `ccshop.admin`    
 
 ## All Permissions
+
 - `ccshop.user` - access user commands
+- `ccshop.user.createshop` - allow creating player shops
+- `ccshop.user.manage` - allows users to manage their shops from `/ccshop manage` command. Limited to shops within 16 blocks of you. 
+- `ccshop.user.manage.remote` - removes the distance limit on management command. 
+- `ccshop.user.stockcheck` - allows a user to access the stock checker for their shops.
 - `ccshop.user.setlang` - allow users to select their own language
-- `ccshop.createshop` - allow a player to create shops
+
 - `ccshop.admin` - access admin commands
+
 - `ccShop.bypass.shopProtection` - allows bypassing of sign and chest protection for shops
