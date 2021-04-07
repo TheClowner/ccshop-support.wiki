@@ -18,6 +18,7 @@ Anyone you wish to be able to make shops will need the `ccshop.user` permission 
 To access the admin commands, you need the `ccshop.admin` permission, and `ccShop.bypass.shopProtection` will let you bypass chest and sign protection for shops.
 
 You can then create a shop by placing a sign with `[shop]` on the top line.    
+Right clicking the sign will then open a management GUI.     
 You can change what this first line text should be in lang.yml.
 
 ### Configuration
