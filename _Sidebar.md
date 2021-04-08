@@ -1,3 +1,5 @@
+![](https://clownercraft.net/static/images/ccShop/ResourceIcon-128.png)
+
 ## Documentation
 - [Wiki Home](https://github.com/TheClowner/ccshop-support/wiki)
 - [Installation / Getting Started](https://github.com/TheClowner/ccshop-support/wiki/Getting-Started)
