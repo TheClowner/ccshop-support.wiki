@@ -41,14 +41,14 @@ You can also specify more on the sign, but these are all optional:
 
 ### Configuration
 If you do want to change things, the configuration is split into several files:    
-- **config.yml**:    
+- **config.yml**: [View Default File](https://github.com/TheClowner/ccshop-support/blob/main/config.yml)    
   Misc/General settings.     
-- **guiitems.yml**:    
+- **guiitems.yml**: [View Default File](https://github.com/TheClowner/ccshop-support/blob/main/guiitems.yml)    
   Change which items are used within the GUIs.    
-- **limits.yml**:    
+- **limits.yml**: [View Default File](https://github.com/TheClowner/ccshop-support/blob/main/limits.yml)     
   Control limitations of player shops, eg. ban items, change how many chests you can link, etc.     
   > See the [Limits page](https://github.com/TheClowner/ccshop-support/wiki/Limits) for more info.    
-- **lang.yml**: 
+- **lang.yml**:  [View Default File](https://github.com/TheClowner/ccshop-support/blob/main/lang.yml)    
   Control language options, including sign text and currency formatting.     
   > See the [Language page](https://github.com/TheClowner/ccshop-support/wiki/Language) for more info.    
 
