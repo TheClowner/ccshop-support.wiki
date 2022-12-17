@@ -26,11 +26,19 @@ Sign Format:
 > **Line 1:** `[shop]`   
 > *optional* **Line 2:** Item Name or `auto`   
 > *optional* **Line 3:** Item Price - the price for **each** item   
-> *optional* **Line 4:** `buy` or `sell` - whether this is a buy or sell shop   
+> *optional* **Line 4:** `buy` and/or `sell` - whether this is a buy or sell shop   
 >    
 > `auto` as an item name will add the items found in the shops storage.   
 > To set a different buy and sell price, use the format `b[buyPrice] s[sellPrice]`.   
 > The first line is required, but all other options can be set in the GUI instead.    
+
+Example:
+> [shop]   
+> COAL   
+> b19.99 s10   
+> buy sell   
+
+> This sets up a shop which will let people buy coal for $19.99 and sell it back to you for $10.   
 
 Right clicking on the sign will open a Shop manager GUI, which allows you to change some of the shop settings, as well as open it to allow customers to use it.
 
