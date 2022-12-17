@@ -29,7 +29,7 @@ Sign Format:
 > *optional* **Line 4:** `buy` or `sell` - whether this is a buy or sell shop   
 >    
 > `auto` as an item name will add the items found in the shops storage.   
-> To set a different buy and sell price, use the format `b[buyPrice] s[sellPrice].   
+> To set a different buy and sell price, use the format `b[buyPrice] s[sellPrice]`.   
 > The first line is required, but all other options can be set in the GUI instead.    
 
 Right clicking on the sign will open a Shop manager GUI, which allows you to change some of the shop settings, as well as open it to allow customers to use it.
