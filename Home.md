@@ -25,7 +25,7 @@ Setting up a shop is as simple as placing a sign near a container.
 Sign Format:   
 > **Line 1:** `[shop]`   
 > *optional* **Line 2:** Item Name or `auto`   
-> *optional* **Line 3:** Item Price - the price for **each** item.   
+> *optional* **Line 3:** Item Price - the price for **each** item. Use for format `b[price] s[price]` to set different buy and sell prices.    
 > *optional* **Line 4:** `buy` or `sell` - whether this is a buy or sell shop   
 > `auto` as an item name will add the items found in the shops storage.   
 > The first line is required, but all other options can be set in the GUI instead.    
