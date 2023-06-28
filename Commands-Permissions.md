@@ -19,6 +19,7 @@
 | Permission                         | Description                                       |
 |------------------------------------|---------------------------------------------------|
 | **`ccshop.use.playershop`**        | Allow buying/selling from player shops.           |
+| **`ccshop.use.adminshop`**         | Allow buying/selling from admin shops.            |
 | **`ccshop.create.playershop`**     | Allow creating player shops.                      |
 | **`ccshop.user`**                  | Access basic user commands.                       |
 | **`ccshop.user.*`**                | Gives all User permissions listed below.          |
@@ -30,6 +31,8 @@
 | Permission                         | Description                                       |
 |------------------------------------|---------------------------------------------------|
 | **`ccshop.admin`**                 | Access admin commands.                            |
+| **`ccshop.create.adminshop`**      | Allow creating admin shops.                       |
+| **`ccShop.admin.manageAdminShop`** | Allow managing admin shops.                       |
 | **`ccShop.bypass.*`**              | Bypass all protection and limits.                 |
 | **`ccShop.bypass.shopprotection`** | Allows bypassing of sign and chest protection for shops. |
 | **`ccshop.bypass.shoplimit`**      | Allows bypassing the shop limit.                  |
