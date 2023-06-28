@@ -1,8 +1,10 @@
 # ccShop - Modern Player Shops 
-### Modern Sign / Chest based player shops. GUI based. 
-ccShop is a **premium** Spigot/Paper plugin that adds player shops. The shops require in-world storage (ie chest, barrel) and a sign, with GUI-menus for buying/selling and managing the shop that open from the sign.
+### Modern Sign / Chest based player and admin shops. GUI based. 
+ccShop is a **premium** Spigot/Paper plugin that adds player and admin shops.   
 
-Spigot and Paper **1.14 to 1.16** are supported.
+Player shops require in-world storage (ie chest, barrel) and a sign, with GUI-menus for buying/selling and managing the shop that open from the sign.
+
+Spigot and Paper **1.14 to 1.20** are supported.
 
 ## Links:
 - [Buy on Spigot](https://www.spigotmc.org/resources/ccshop-%C2%BB-modern-gui-chest-shops-%C2%BB-1-14-x-1-16-x-%C2%BB-launch-sale-%C2%AB.91044/)
@@ -40,7 +42,9 @@ Example:
 
 > This sets up a shop which will let people buy coal for $19.99 and sell it back to you for $10.   
 
-Right clicking on the sign will open a Shop manager GUI, which allows you to change some of the shop settings, as well as open it to allow customers to use it.
+Right clicking on the sign will open a Shop manager GUI, which allows you to change some of the shop settings, as well as open it to allow customers to use it.    
+
+For Admin shops, use `[adminshop]` on the first line. Shift + Right Click opens the GUI.   
 
 ## Plugin Features:
 ### General:
@@ -120,3 +124,8 @@ You can customise limits on a number of shop features:
   - The maximum distance a container or sign can be from the first shop sign. (default 16 blocks)
   - The number of items per shop (default 5)
   - The number of shops each player can create (default unlimited)
+
+- **Admin Shop Buy and Sell Caps**    
+You can limit how many of a given item a player can buy/sell at an admin shop:
+  - Individual caps are set per-item in the admin shop GUI
+  - Caps can be timed, or infinite (use -1 for caps that never expire)
