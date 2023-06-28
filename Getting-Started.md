@@ -16,10 +16,12 @@ ccShop should work immediately out of the box, without changing any settings.
 You only need to ensure you have the correct permissions.   
 
 ### Permissions
-Anyone you wish to be able to make shops will need the `ccshop.create.playershop` permission.
-Anyone you wish to be able to buy or sell at shops will need the `ccshop.use.playershop` permission.
+Anyone you wish to be able to make _**player**_ shops will need the `ccshop.create.playershop` permission.   
+Anyone you wish to be able to buy or sell at shops will need the `ccshop.use.playershop` permission.   
 
-To access the admin commands, you need the `ccshop.admin` permission, and `ccShop.bypass.shopProtection` will let you bypass chest and sign protection for shops.
+To create _**admin**_ shops you will need the `ccshop.create.adminshop` and `ccShop.admin.manageAdminShop` permissions. 
+
+To access other admin commands, you need the `ccshop.admin` permission, and `ccShop.bypass.shopProtection` will let you bypass chest and sign protection for shops.
 
 To access player commands (and remotely manage shops) you'll need `ccshop.user.*`
 
@@ -27,6 +29,7 @@ To access player commands (and remotely manage shops) you'll need `ccshop.user.*
 
 ### Creating a Shop
 You can create a shop by placing a sign with **`[shop]`** on the top line.    
+> Or **`[adminshop]`** to create admin shops. A chest is not required for admin shops. 
 You can change what this first line text should be in lang.yml.   
 
 **Right clicking** the sign will then open a **management GUI.**    
