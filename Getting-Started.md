@@ -20,6 +20,7 @@ Anyone you wish to be able to make _**player**_ shops will need the `ccshop.crea
 Anyone you wish to be able to buy or sell at shops will need the `ccshop.use.playershop` permission.   
 
 To create _**admin**_ shops you will need the `ccshop.create.adminshop` and `ccShop.admin.manageAdminShop` permissions. 
+To use the admin shop (ie. buy or sell from it) you'll need `ccshop.use.adminShop`.   
 
 To access other admin commands, you need the `ccshop.admin` permission, and `ccShop.bypass.shopProtection` will let you bypass chest and sign protection for shops.
 
